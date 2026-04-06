@@ -1,0 +1,13 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: ScreenSaverEnabled
+  Id: g=3e59a50bba5726d1faccc83f276aa3fa
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: ScreenSaverTimeout
+  Id: g=fe1de29718d197b5378c10c69613edf5
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:02:00.0000000"
